@@ -1,0 +1,356 @@
+/*--------------------------------------------------------------
+# Clínica Mente Sana - Custom Overrides
+--------------------------------------------------------------*/
+
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Nunito+Sans:wght@300;400;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+  --default-font: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --heading-font: "Cormorant Garamond", Georgia, serif;
+  --nav-font: "Nunito Sans", system-ui, sans-serif;
+
+  /* Color System — Sage-teal palette */
+  --background-color: #ffffff;
+  --default-color: #2e3b38;
+  --heading-color: #183830;
+  --accent-color: #3d7a6d;
+  --surface-color: #ffffff;
+  --contrast-color: #ffffff;
+
+  --nav-color: #183830;
+  --nav-hover-color: #3d7a6d;
+  --nav-mobile-background-color: #ffffff;
+  --nav-dropdown-background-color: #ffffff;
+  --nav-dropdown-color: #183830;
+  --nav-dropdown-hover-color: #3d7a6d;
+}
+
+.light-background {
+  --background-color: #f2f7f5;
+  --surface-color: #ffffff;
+}
+
+/* ---- Hero ---- */
+.hero .hero-image img {
+  border-radius: 2rem;
+  box-shadow: 0 20px 60px rgba(61, 122, 109, 0.18);
+}
+.hero .shape-1 {
+  background: color-mix(in srgb, var(--accent-color), transparent 80%);
+}
+.hero .shape-2 {
+  background: color-mix(in srgb, var(--accent-color), transparent 65%);
+}
+.hero .btn-primary {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+.hero .btn-outline {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+.hero .btn-outline:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+.hero .stat-number {
+  color: var(--accent-color);
+  font-family: var(--heading-font);
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+/* ---- Section titles ---- */
+.section-title h2 {
+  font-size: 2.8rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+.section-title .title-shape svg {
+  color: var(--accent-color);
+}
+
+/* ---- About ---- */
+.about .subtitle {
+  color: var(--accent-color);
+  font-family: var(--nav-font);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+.about .info-item .label {
+  color: var(--accent-color);
+  font-weight: 700;
+  font-family: var(--nav-font);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ---- Skills (Valores) ---- */
+.skills .skill-box {
+  border-left: 3px solid var(--accent-color);
+  padding-left: 1.2rem;
+}
+.skills .progress-bar {
+  background-color: var(--accent-color);
+}
+
+/* ---- Services ---- */
+.services .service-item i.icon {
+  color: var(--accent-color);
+  font-size: 2.2rem;
+}
+.services .service-item {
+  border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 75%);
+  padding-top: 1.2rem;
+  transition: border-color 0.3s;
+}
+.services .service-item:hover {
+  border-top-color: var(--accent-color);
+}
+.services .btn-outline-primary {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+.services .btn-outline-primary:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+/* ---- Resume (Equipo) ---- */
+.resume .timeline-dot {
+  background-color: var(--accent-color);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 60%);
+}
+.resume .timeline-item::before {
+  background: color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+/* ---- FAQ ---- */
+.faq .faq-item h3 {
+  font-family: var(--nav-font);
+  font-weight: 600;
+  font-size: 1rem;
+}
+.faq .faq-item.faq-active {
+  border-color: var(--accent-color);
+}
+
+/* ---- Contact ---- */
+.contact .section-category {
+  color: var(--accent-color);
+  font-family: var(--nav-font);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+.contact .btn-submit {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+.contact .contact-info i {
+  color: var(--accent-color);
+  font-size: 1.3rem;
+}
+.contact .map-link {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+/* ---- Footer ---- */
+.footer {
+  background-color: #183830;
+  color: #cde0db;
+}
+.footer .sitename {
+  color: #7fc4b5;
+}
+.footer .social-links a {
+  color: #cde0db;
+}
+.footer .social-links a:hover {
+  color: #7fc4b5;
+}
+.footer .credits a {
+  color: #7fc4b5;
+}
+
+/* ---- Testimonials ---- */
+.testimonials .profile-img {
+  border: 3px solid color-mix(in srgb, var(--accent-color), transparent 50%);
+}
+
+/* ---- Portfolio / Enfoques ---- */
+.portfolio .portfolio-filters .filter-active {
+  color: var(--accent-color);
+  border-bottom: 2px solid var(--accent-color);
+}
+
+/* ---- Scroll Top ---- */
+.scroll-top {
+  background-color: var(--accent-color);
+}
+
+/* ---- Headings refinement ---- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  letter-spacing: -0.3px;
+}
+.nav-font-el {
+  font-family: var(--nav-font);
+}
+
+/* ---- Header logo ---- */
+.header .sitename {
+  font-family: var(--heading-font);
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: var(--heading-color);
+}
+
+/* ---- Background hero decorative ---- */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 75% 50%, 
+    color-mix(in srgb, var(--accent-color), transparent 90%) 0%, 
+    transparent 60%);
+  pointer-events: none;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+/* ---- Pill badge ---- */
+.badge-psych {
+  background: color-mix(in srgb, var(--accent-color), transparent 85%);
+  color: var(--accent-color);
+  font-family: var(--nav-font);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 0.35em 0.9em;
+  border-radius: 50px;
+  display: inline-block;
+  margin-bottom: 0.6rem;
+}
+
+/* ---- Team card ---- */
+.team-card {
+  background: var(--surface-color);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(24, 56, 48, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(24, 56, 48, 0.14);
+}
+.team-card .team-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+.team-card .team-info {
+  padding: 1.4rem;
+}
+.team-card .team-role {
+  color: var(--accent-color);
+  font-family: var(--nav-font);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.team-card .team-name {
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.2rem 0 0.5rem;
+}
+.team-card .team-specialty {
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--default-color), transparent 35%);
+  margin-bottom: 0;
+}
+
+/* ---- Value icons ---- */
+.value-icon-wrap {
+  width: 56px;
+  height: 56px;
+  background: color-mix(in srgb, var(--accent-color), transparent 85%);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.value-icon-wrap i {
+  color: var(--accent-color);
+  font-size: 1.6rem;
+}
+
+/* ---- Enfoque therapy card ---- */
+.enfoque-card {
+  background: var(--surface-color);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 24px rgba(24,56,48,0.07);
+  height: 100%;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.enfoque-card:hover {
+  border-bottom-color: var(--accent-color);
+  box-shadow: 0 12px 40px rgba(24,56,48,0.13);
+  transform: translateY(-4px);
+}
+.enfoque-card .enfoque-num {
+  font-family: var(--heading-font);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--accent-color), transparent 75%);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+.enfoque-card h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+.enfoque-card p {
+  font-size: 0.92rem;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  margin: 0;
+}
+
+/* ---- Stats strip ---- */
+.stats-strip {
+  background: var(--accent-color);
+  color: white;
+  padding: 3rem 0;
+}
+.stats-strip .stat-num {
+  font-family: var(--heading-font);
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.stats-strip .stat-lbl {
+  font-family: var(--nav-font);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  opacity: 0.85;
+  margin-top: 0.3rem;
+}
